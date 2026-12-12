@@ -1,4 +1,4 @@
-# Maciek | Just Services
+# Maciex | Just Services
 
 I write code for websites, web apps and FiveM servers. At [Just Services](https://www.behance.net/nextlevelworks), I work with Domix, who designs the interfaces in Figma.
 
